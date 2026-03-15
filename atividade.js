@@ -25,11 +25,11 @@ let numero = Math.floor(Math.random() * 3);
 let computador;
 
 if (numero === 0) {
-    computador = 1; // pedra
+    computador = 1; 
 } else if (numero === 1) {
-    computador = 2; // papel
+    computador = 2;
 } else {
-    computador = 3; // tesoura
+    computador = 3;
 }
 
 console.log("Usuário escolheu: " + usuario);
